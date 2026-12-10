@@ -247,3 +247,7 @@ Python · Threading · Concurrency · Rate Limiting · Pytest · GitHub Actions 
 The goal of this project is to understand and implement common rate-limiting algorithms while building a small Python library with a clear API, automated tests, and CI.
 
 It demonstrates practical experience with Python development, concurrency, testing, algorithms, and software design.
+
+## Concurrency review
+
+When comparing strategies, test requests at the window boundary and simultaneous requests against the same limiter. Distinguish per-process thread safety from distributed coordination across multiple processes.

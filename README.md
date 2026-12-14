@@ -251,3 +251,5 @@ It demonstrates practical experience with Python development, concurrency, testi
 ## Concurrency review
 
 When comparing strategies, test requests at the window boundary and simultaneous requests against the same limiter. Distinguish per-process thread safety from distributed coordination across multiple processes.
+
+**Verification checklist:** Test requests exactly at the window boundary, concurrent requests on one key and independence between distinct keys.

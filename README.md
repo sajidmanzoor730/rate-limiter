@@ -252,4 +252,4 @@ It demonstrates practical experience with Python development, concurrency, testi
 
 When comparing strategies, test requests at the window boundary and simultaneous requests against the same limiter. Distinguish per-process thread safety from distributed coordination across multiple processes.
 
-**Verification checklist:** Test requests exactly at the window boundary, concurrent requests on one key and independence between distinct keys.
+**How to verify:** Use a controlled test clock rather than a real sleep for window-boundary checks. Probe just before, exactly at, and just after the boundary. Compare the accepted count for one hot key with the result for an unrelated key.
